@@ -10,63 +10,69 @@ https://impl.workday.com/wday/authgwy/onetp5/login.htmld?redirect=n
 https://teleperformance.sharepoint.com/sites/ApplicationSupportTeam/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=2VuNpV&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1715782562671&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA0MTEyMjMxNSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&cid=43e54ff5%2D89b6%2D4349%2Da00b%2De6f4dc4c5355&FolderCTID=0x0120003DB6286EFB6C334AA1BD99C5BA690CED&id=%2Fsites%2FApplicationSupportTeam%2FShared%20Documents%2FGeneral%2FProducts%2Fworkday
 
 ----------------------------------------------------------------------------------------------------------------
-![image.png](/.attachments/image-d2b1fca5-d206-4272-bd82-89cf85c13407.png)
-![image.png](/.attachments/image-eca6c0b0-10cd-4463-a890-a2ac8bff2b01.png)
-![image.png](/.attachments/image-a8cb1dab-e0cb-4697-92cd-a63344c2a739.png)
-![image.png](/.attachments/image-6464b153-c960-4c47-9908-699e0587d887.png)
-![image.png](/.attachments/image-9b304568-13dd-40bf-b477-f46759547463.png)
-![image.png](/.attachments/image-c98bb3fa-641d-4154-a1c7-168bf82cfded.png)
-![image.png](/.attachments/image-7c888ec4-7c67-4687-8af2-384fa1faacff.png)
-![image.png](/.attachments/image-c289bdfb-0176-4891-93c8-af72dbd040af.png)
-![image.png](/.attachments/image-ee58144b-03b7-4dc1-b38e-6098a7e71855.png)
-![image.png](/.attachments/image-ac577a2d-867c-4240-a860-9d96ac392664.png)
-![image.png](/.attachments/image-553b0dda-c5c5-4b9f-aacf-34892f3f4f96.png)
-![image.png](/.attachments/image-486d2e1e-f1a7-4eec-84f8-59ed4eaa8cb0.png)
-![image.png](/.attachments/image-01646b87-f849-4d84-80e2-cd227758d9cc.png)
-![image.png](/.attachments/image-a4e23ce6-ea7c-43ed-a6db-cb633660cd9a.png)
-![image.png](/.attachments/image-cff72248-8e0a-4575-82a2-bbce19db9962.png)
-![image.png](/.attachments/image-19b82fee-c432-4363-a2e0-f144f0d020c3.png)
-![image.png](/.attachments/image-a1c467d2-6053-44c5-b218-5a656f85c818.png)
-![image.png](/.attachments/image-aea878eb-5c00-4222-b08c-ae4eeb0043ae.png)
-![image.png](/.attachments/image-917c29fc-a8ed-46e9-82de-6f125a0a72a3.png)
-![image.png](/.attachments/image-b029a722-7b3e-4933-8012-c2c4462e9873.png)
-![image.png](/.attachments/image-231de9b8-9c3a-4add-9e76-aa5fb3b90c42.png)
-![image.png](/.attachments/image-298c946c-da03-4a8a-b6f2-8da28654d511.png)
-![image.png](/.attachments/image-40c87b9f-e8b9-4a90-aeff-0eda2844d86e.png)
-![image.png](/.attachments/image-0de3d374-3a9b-4deb-b50c-60de6b06dc53.png)
-![image.png](/.attachments/image-30561a98-4205-4990-972f-007cbc8677ee.png)
-![image.png](/.attachments/image-b47b1897-230b-4861-9cdc-dce91e95c660.png)
-![image.png](/.attachments/image-fc4d4847-1c73-4a9c-85c8-12faf2f3d1bc.png)
-![image.png](/.attachments/image-20d54afc-0aa3-4e31-a06f-89c0e103aec9.png)
-![image.png](/.attachments/image-1900faa0-7c87-4d7e-b649-b9f44c65a371.png)
-![image.png](/.attachments/image-607a3efa-d2e4-46fa-934a-49dd0b2d24e1.png)
-![image.png](/.attachments/image-e304ecf2-463f-4668-852c-e9f011c2c39c.png)
-![image.png](/.attachments/image-c1019bf6-1864-4177-a3ac-3e7766b08575.png)
-![image.png](/.attachments/image-98385e1d-0b9e-477c-9f40-6459a07af973.png)
-![image.png](/.attachments/image-bebef716-8d5f-46ba-adfd-9bf44b30727d.png)
-![image.png](/.attachments/image-c5d01d26-9c8e-4b2f-a417-179b33961da5.png)
-![image.png](/.attachments/image-28ed8c0e-8e10-4be9-b5b6-126a4ea20d67.png)
-![image.png](/.attachments/image-0c9a12d3-1772-4ef6-98ea-903ecb0505de.png)
-![image.png](/.attachments/image-35aeb948-543e-4c88-9288-66430e4ce6b0.png)
-![image.png](/.attachments/image-e2b61e56-a1ca-40ad-875f-e7b0288bccf6.png)
-![image.png](/.attachments/image-12ee9da6-bc12-4acb-85bc-42b3b3a65cd9.png)
-![image.png](/.attachments/image-d4523792-2ab0-4683-87d2-367b60778969.png)
-![image.png](/.attachments/image-dddddd6b-2c44-4a21-845e-da643172adf1.png)
-![image.png](/.attachments/image-3a35a20c-85ed-4ba0-a41e-4752b0f0cc03.png)
-![image.png](/.attachments/image-d8ebcf1c-15ae-4bae-a268-45f7fc56e756.png)
-![image.png](/.attachments/image-6688a8ca-4439-47db-955d-5c5899c448f7.png)
-![image.png](/.attachments/image-3b262b91-a1f2-4297-808a-96482b7e4c9a.png)
-![image.png](/.attachments/image-00b5458b-46ce-4fbc-b76b-65198363e219.png)
-![image.png](/.attachments/image-0ff630e3-03e8-4642-9b60-f20c8cc9dddd.png)
-![image.png](/.attachments/image-0dc10514-bdf2-4e1a-a2a9-ef1953b58e9a.png)
-![image.png](/.attachments/image-9eea7d37-da4d-489a-a5bb-16fa34561060.png)
-![image.png](/.attachments/image-124572e4-9b00-4304-b862-5290422d8b29.png)
-![image.png](/.attachments/image-bfa29689-31ef-4bf4-87ae-c63ab15a2008.png)
-![image.png](/.attachments/image-744f1401-b5da-4c75-86b5-a5d580c2016e.png)
-![image.png](/.attachments/image-60e78327-2e2a-49c3-b0d1-d752ddb99e08.png)
-![image.png](/.attachments/image-ac4a962f-0ef5-4482-8f88-fc2f7929a036.png)
-![image.png](/.attachments/image-70a1e76c-8216-4b84-9622-e8a393c64e43.png)
-![image.png](/.attachments/image-687854ba-315f-4817-827d-02a1dacd3a3e.png)
-![image.png](/.attachments/image-c4097ac3-5ba8-4d24-b060-50ed4e01de4d.png)
-![image.png](/.attachments/image-a4ff9fe1-3d64-494c-b60e-925a8852d0be.png)
-![image.png](/.attachments/image-979c4755-a53a-460c-89aa-4bec7f0839f8.png)
+**Videos KPMG**
+[Workday KPMG-Teleperformance - Functional - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=ooOaNQ&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1729790332455&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA5MTIyMTMxOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=6a1b5da1%2D70a1%2Da000%2D1ebd%2Db08bb9c17f48&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20recordings%2FFunctional&viewid=6582c288%2D169c%2D40e6%2D874e%2D1ca195b25b29)
+
+- [ ] Modules
+
+- **HCM**
+[Workday KPMG-Teleperformance - HCM - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=ooOaNQ&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1729790332455&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA5MTIyMTMxOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=6a1b5da1%2D70a1%2Da000%2D1ebd%2Db08bb9c17f48&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20recordings%2FFunctional%2FHCM&viewid=6582c288%2D169c%2D40e6%2D874e%2D1ca195b25b29)
+
+- **Recruiting**
+[Workday KPMG-Teleperformance - Recruiting - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=ooOaNQ&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1729790332455&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA5MTIyMTMxOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=6a1b5da1%2D70a1%2Da000%2D1ebd%2Db08bb9c17f48&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20recordings%2FFunctional%2FRecruiting&viewid=6582c288%2D169c%2D40e6%2D874e%2D1ca195b25b29)
+
+- **Onboarding**
+
+[Workday KPMG-Teleperformance - Onboarding - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=ooOaNQ&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1729790332455&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA5MTIyMTMxOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=6a1b5da1%2D70a1%2Da000%2D1ebd%2Db08bb9c17f48&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20recordings%2FFunctional%2FOnboarding&viewid=6582c288%2D169c%2D40e6%2D874e%2D1ca195b25b29)
+
+
+
+**E-Book**  ( HCM-Recruiting-Fundamental)
+[Workday: My Library](https://workday2.vitalsource.com/home/my-library)
+
+Comunity
+[Documentation](https://doc.workday.com/)
+
+----
+**Link Tenant**
+Production link:
+https://www.myworkday.com/onetp/d/home.htmld)
+
+
+ **TP1** 
+https://impl.workday.com/onetp1/d/home.htmld
+
+**TP2** 
+https://impl.workday.com/onetp2/d/home.htmld)
+
+**TP3**
+https://impl.workday.com/onetp3/d/home.htmld
+
+**TP4** 
+https://impl.workday.com/onetp4/d/home.htmld
+
+**TP5**
+https://impl.workday.com/wday/authgwy/onetp5/login.htmld?redirect=n
+
+**KPMG PORTAL**
+https://kpmgusmngdsvcs.service-now.com
+
+**Sanbox:**
+https://impl.workday.com/onetp/d/pex/home.htmld
+
+**KT Presentation**
+[Workday KPMG-Teleperformance - KT presentations - Todos los documentos]
+
+(https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=tpIDya&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1730135134803&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA5MTIyMTMxOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=3f645ea1%2D502f%2Da000%2D22e6%2Db98b52c08a48&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20presentations)
+
+**KT Integration** Recording
+[Workday KPMG-Teleperformance - KT recordings - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=vSiGDu&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1730135426181&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA5MTIyMTMxOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&CID=86645ea1%2D9031%2Da000%2D22e6%2Dba45ec5d7b5d&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20recordings)
+
+
+**Recording** KPMG
+[Workday KPMG-Teleperformance - 01. Knowledge transfer - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=15va31&CID=d4194afd%2D4ab7%2D4959%2D84a9%2D8748d4d90c48&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2FPhase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer&viewid=6582c288%2D169c%2D40e6%2D874e%2D1ca195b25b29)
+
+[Workday KPMG-Teleperformance - General - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?e=5%3Aff219e19dd5e41e687e55da3588ed5b2&sharingv2=true&fromShare=true&at=9&cid=7d31546f%2D8ae9%2D4985%2D9cf7%2D891cfffdabb7&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1737409893459&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDEyMDEwMDIxNyIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
+
+TTT
+[Workday KPMG-Teleperformance - TTT Material Creation - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=Ph1BGv&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1738018553446&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDEyMDEwMDIyMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9&CID=75c27ba1%2D2088%2Db000%2D5248%2D784b5067c496&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2F2%2E%20Phase%201%2D%20Pilots%2F09%2E%20BAU%2FTTT%20Material%20Creation)
