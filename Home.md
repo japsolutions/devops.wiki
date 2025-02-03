@@ -76,3 +76,10 @@ https://impl.workday.com/onetp/d/pex/home.htmld
 
 TTT
 [Workday KPMG-Teleperformance - TTT Material Creation - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=Ph1BGv&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1738018553446&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDEyMDEwMDIyMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9&CID=75c27ba1%2D2088%2Db000%2D5248%2D784b5067c496&cidOR=SPO&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2F2%2E%20Phase%201%2D%20Pilots%2F09%2E%20BAU%2FTTT%20Material%20Creation)
+
+----
+CR Template
+
+https://teleperformance.sharepoint.com/:x:/r/sites/WorkdayKPMG-Teleperformance/_layouts/15/Doc.aspx?sourcedoc=%7B76B4B649-C4EA-440D-9B2C-FFBEC66695F6%7D&file=Workday%20CRs%20template.xlsx&action=default&mobileredirect=true&CID=CB3C3A31-E53A-4348-8FF9-E903A16AA905&wdLOR=c9F5F552D-48A6-42EA-801E-0B6C4EA692FD
+
+
