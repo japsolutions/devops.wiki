@@ -82,4 +82,7 @@ CR Template
 
 https://teleperformance.sharepoint.com/:x:/r/sites/WorkdayKPMG-Teleperformance/_layouts/15/Doc.aspx?sourcedoc=%7B76B4B649-C4EA-440D-9B2C-FFBEC66695F6%7D&file=Workday%20CRs%20template.xlsx&action=default&mobileredirect=true&CID=CB3C3A31-E53A-4348-8FF9-E903A16AA905&wdLOR=c9F5F552D-48A6-42EA-801E-0B6C4EA692FD
 
+----
+jira Board
 
+https://onetp-workday.atlassian.net/browse/TP-25429
