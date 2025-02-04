@@ -3,9 +3,7 @@ Workday Erp
 
 ALL DOCUMENTS
 https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?e=5%3Aff219e19dd5e41e687e55da3588ed5b2&sharingv2=true&fromShare=true&at=9&cid=7d31546f%2D8ae9%2D4985%2D9cf7%2D891cfffdabb7&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral&OR=Teams%2DHL&CT=1721400055764&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA2MTMxODQwOCIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D
-
-https://impl.workday.com/wday/authgwy/onetp5/login.htmld?redirect=n
-
+---
 **Sumary**
 https://teleperformance.sharepoint.com/sites/ApplicationSupportTeam/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=2VuNpV&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1715782562671&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNDA0MTEyMjMxNSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D&cid=43e54ff5%2D89b6%2D4349%2Da00b%2De6f4dc4c5355&FolderCTID=0x0120003DB6286EFB6C334AA1BD99C5BA690CED&id=%2Fsites%2FApplicationSupportTeam%2FShared%20Documents%2FGeneral%2FProducts%2Fworkday
 
