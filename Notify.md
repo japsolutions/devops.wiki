@@ -163,3 +163,70 @@ https://teleperformance.sharepoint.com/:w:/s/ApplicationSupportTeam/ERsjPrDUy2NL
 **The firs you  need search the client in client table** 
 ![imagen.png](/.attachments/imagen-a5046ea2-aebc-4eda-9388-efa8cd74f446.png)
 
+--- user creation
+
+# The main **tables** to create new users are:
+
+- [ ] **[users].[User]**
+- [ ] **[users].[UserClientLocation]**
+- [ ] **[users].[UserRole]**
+
+
+**Scripts to create a New User** 
+
+# 1. **User Creation******
+ 
+**INSERT INTO [users].[User]
+	([UserFirstName], [UserLastName], [UserEmailAddress], [UserCCMS],[LocationId])
+VALUES
+	('Jorge', 'Munoz', 'munozmalpica.5@nlsa.teleperformance.com', 'munozmalpica.5','6')**
+
+----
+
+# 2. **Assign Client Location******
+ 
+**INSERT INTO [users].[UserClientLocation]
+           ([UserEmailAddress]
+           ,[ClientLocationId])
+     VALUES
+           ('munozmalpica.5@nlsa.teleperformance.com','6')**
+----
+
+# 3. **Assign Role******
+ 
+**INSERT INTO [users].[UserRole]
+           ([UserEmailAddress]
+           ,[RoleTpCode])
+     VALUES
+           ('munozmalpica.5@nlsa.teleperformance.com'
+           ,380003)**
+
+--------
+Appis
+https://api.notify.ontp.app/adm/healthchecks
+https://api.notify.ontp.app/business/healthchecks
+https://api.notify.ontp.app/healthchecks
+api.notify.ontp.app/adm -> aznprd-neu-tpnt-app01
+api.notify.ontp.app/ -> aznprd-neu-tpnt-app02  (Ruta por default)
+api.notify.ontp.app/business -> aznprd-neu-tpnt-app04
+
+Storage
+https://storage.notify.ontp.app/clients/
+
+
+**Other queries**
+
+SELECT UC.UserEmailAddress, CL.ClientLocationId, C.ClientName, C.ClientTpCode
+FROM [users].[UserClientLocation] UC
+inner join [clients].ClientLocation CL ON UC.ClientLocationId = CL.ClientLocationId
+inner join [clients].Client C ON CL.ClientTpCode = C.ClientTpCode
+--where [UserEmailAddress] = 'ahumadapereira.5@nlsa.teleperformance.com'
+
+SELECT C.ClientTpCode, C.ClientName, CL.ClientLocationId,CL.AuditClientLocationId, CL.LocationId, LC.CountryName from [clients].ClientLocation CL
+inner join [clients].Client C ON CL.ClientTpCode = C.ClientTpCode
+inner join locations.Location L ON CL.LocationId = L.LocationId
+inner join locations.Country LC ON L.CountryTpCode = LC.CountryTpCode
+
+
+![image.png](/.attachments/image-a9bdba8e-f239-4dea-bfbc-74c18f9bff61.png)
+
