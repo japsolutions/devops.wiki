@@ -12,19 +12,19 @@
 [Workday: My Library](https://workday2.vitalsource.com/home/my-library)
 
 - [ ] **Comunity**
-[Documentation](https://doc.workday.com/)
+[Documentation](https://doc.workday.com/
 
 ----
 **Link Tenant**
 Production link:
-https://www.myworkday.com/onetp/d/home.htmld)
+https://www.myworkday.com/onetp/d/home.htmld
 
 
  **TP1** 
 https://impl.workday.com/onetp1/d/home.htmld
 
 **TP2** 
-https://impl.workday.com/onetp2/d/home.htmld)
+https://impl.workday.com/onetp2/d/home.htmld
 
 **TP3**
 https://impl.workday.com/onetp3/d/home.htmld
