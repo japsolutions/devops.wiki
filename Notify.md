@@ -1,0 +1,180 @@
+Test conexion
+( Test-NetConnection -ComputerName "notify.ontp.app" -Port 443 -InformationLevel "Detailed" )
+bastion>
+nprneutpntwvm01
+
+https://www.notify.ontp.app/auth/login 
+
+
+Environments
+
+- [ ] **Dev Environment******
+
+1.	Resource groups:  Dev-TPBanner
+2.	Subscription: Teleperformance Colombia
+3.	App Service:
+-	tpNT-message-api: API used to generate messages for users.
+-	tpNt-auth-api: API used for generate tokens and refresh token.
+-	tpNt-adm-api: API used for consult and register data about clients, subsidiaries with the Data Centralization structure.
+-	tpNt-business-api: API used for consult and register data about Campaign, Notifications.
+4.	Application Insights:
+-	tpnt_appinsights: Application for monitoring logs.
+5.	Key vault:
+-	tpbannerkeyvault-dev: Application for store secrets key about the DB connections of clients.
+6.	Function App:
+-	tpNT-scheduled: Function used for consult the queue of the service bus for scheduled notifications.
+7.	Service Bus Namespace:
+-	tpnotify: Storage the scheduled notifications.
+
+- [ ] 8.	**SQL server**
+-	tpnotify-dev: Database to store customer data.
+9.	Storage account:
+-	tpntadmuidev: Web Site.
+-	tpntfiles: Storage contain files (Image, csv, installer desktop).
+-	tpntstencil: Stencil deploy for integrations.
+10.	Web PubSub Service:
+-	tpNT-webpubsub: Generates notifications for the agents.
+
+
+ 
+- [ ] **QA Environment** 
+
+1.	Resource groups:  aznprd-neu-tpnt-rg01
+2.	Subscription: TP Global Non-Production
+3.	App Service:
+-	aznprd-neu-tpnt-app03
+-	aznprd-neu-tpnt-app02
+-	aznprd-neu-tpnt-app01
+-	aznprd-neu-tpnt-app04
+4.	Application Insights:
+-	aznprd-neu-tpnt-appi01
+5.	Key vault:
+-	aznprd-neu-tpnt-kv01
+6.	Function App:
+-	aznprd-neu-tpnt-func01
+7.	Service Bus Namespace:
+-	aznprd-neu-tpnt-sb01
+8.	SQL server
+-	aznprd-neu-tpnt-sql01
+9.	Storage account:
+-	aznprdneutpntst01
+-	aznprdneutpntst02
+10.	Web PubSub Service:
+-	aznprd-neu-tpnt-pbs01
+11.	Virtual machine
+-	nprneutpntwvm01: Virtual Machine for manage the resources in QA and PROD Environment.
+12.	Gateway:
+-	aznprd-neu-tpnt-agw02
+
+
+**Manual de Installation VDI**
+https://teleperformance.sharepoint.com/:w:/s/ApplicationSupportTeam/EW4YYrK716pMnntej4LRLn8BG6iz4rCUXegENnJWjfM-kA?email=Johonny.AhumadaPereira%40teleperformance.com&e=qWMNye
+
+**Tp_Notify_DesktopApp_VDI_Installation_Manual**
+
+https://teleperformance.sharepoint.com/:w:/s/ApplicationSupportTeam/EUjKz_oC-A5Ev3mHrLG6D4ABcIM-frxr-4BtT2LrtcB-IA?email=Johonny.AhumadaPereira%40teleperformance.com&e=86GlbP
+
+**TP_Notify_Resources**
+https://teleperformance.sharepoint.com/:w:/s/ApplicationSupportTeam/EbLisG1ca_FAjfp8n3JeZdkBOQ2HG_mo30E8VJw8lt62Aw?email=Johonny.AhumadaPereira%40teleperformance.com&e=6rkpQR
+
+
+
+---- 
+
+**-  **Training Section 1****
+https://teleperformance.sharepoint.com/:v:/s/ApplicationSupportTeam/EVU7mENH_N1MiZQYXXCj79ABZDxSFfEJmx9NfiCnhPm8AA?email=Johonny.AhumadaPereira%40teleperformance.com&e=MIOgQP
+
+**-  **Training Section 2****
+https://teleperformance.sharepoint.com/:v:/r/sites/ApplicationSupportTeam/Shared%20Documents/General/Products/TP%20Notify/2.Technical%20Knowledge/Notify%20-KT%20Session%20%20Techical%20Training-%20Global%20Support%20Team%20_%202-20230510_100353-Meeting%20Recording.mp4?csf=1&web=1&e=NIcYGd
+
+
+
+LINKS APPS
+https://www.notify.ontp.app/auth/login
+
+nprneutpntwvm01
+
+notify.ontp.app
+
+
+EXE
+
+https://teleperformance.sharepoint.com/:u:/s/TrustSafetyProductCommunity-Notify/ERWZcppLdsFIm6iMYkVRT_gBlVmHmKTxIDO95uyVeKC9-Q?e=jZ2jow
+
+or your local networking team to enable routing from Local TP networks to TP GCC Azure hosted private IP for Notify app: 172.26.196.68"
+
+URLs that need to be whitelisted:
+
+•URL web app: www.notify.ontp.app
+•blob storage:  https://storage.notify.ontp.app
+•web pub sub: ws.notify.ontp.app
+•Url app service 1: api.notify.ontp.app/adm
+•Url app service 2: api.notify.ontp.app
+•Url app service 3: api.notify.ontp.app/msg
+
+
+**Installer**
+https://teleperformance.sharepoint.com/:u:/s/ApplicationSupportTeam/EWM9DxhVJu9HlOGkOCbOnHABUC6mBb48xJISWt17UDkAMA?email=Johonny.AhumadaPereira%40teleperformance.com&e=m7vXgt
+
+**URLs White List: **
+
+URL web app: www.notify.ontp.app
+blob storage:   https://storage.notify.ontp.app
+web pub-sub: ws.notify.ontp.app
+Url app service 1: api.notify.ontp.app/adm
+Url app service 2: api.notify.ontp.app
+Url app service 3: api.notify.ontp.app/msg
+Url app service 4: api.notify.ontp.app/business
+
+
+![image.png](/.attachments/image-6f47c0c7-3dc0-4bc6-89f9-689d60b7664f.png)
+
+![image.png](/.attachments/image-4382c59f-657e-4513-a1c8-4dbf47fcccfc.png)
+---
+![image.png](/.attachments/image-b8edfafc-097c-4d4b-8856-f8a02b52ae89.png)
+---
+![image.png](/.attachments/image-c641016a-78e8-4738-a4b5-819e3d1465eb.png)
+---
+![image.png](/.attachments/image-d52a23da-a844-4a1a-a8e4-62d425fc681b.png)
+---
+![image.png](/.attachments/image-d84d6fe4-41d0-45f9-9663-e62826077653.png)
+---
+![image.png](/.attachments/image-7d0f9552-7a7f-4d88-b645-46bbf43d132b.png)
+
+---
+![image.png](/.attachments/image-b573656c-cc43-48df-abfc-a0aa6185fb93.png)
+---
+![image.png](/.attachments/image-5e669c3b-14e0-4667-af27-4b2481244a5a.png)
+---
+![image.png](/.attachments/image-f44ee7cd-3f7e-4036-abce-4377e88f33e3.png)
+---
+![image.png](/.attachments/image-5d8dd820-cb9a-4157-b1b1-ea68274cba8a.png)
+---
+![image.png](/.attachments/image-c93e7b07-d6ad-47a3-a09e-12a692819134.png)
+---
+![image.png](/.attachments/image-3417b36b-149b-4dcb-9e4e-72712854ccfc.png)
+
+*Super Admin Guide
+![image.png](/.attachments/image-df49fa73-57d4-49a0-ab15-761ddd79ca6b.png)
+
+---
+
+**# **Team****
+
+
+Name	Role	eMail
+Ana Maria Acevedo	Product Owner Manager	Ana.Acevedo@teleperformance.com
+Paula Soto Acevedo	Product Owner	Paula.sotoacevedo@teleperformance.com
+Alejandro Acevedo Garcia	Project Manager	Alejandro.acevedogarcia@teleperformance.com
+Jerry Sebastian Lagos	Architect	Jerry.lagoscifuentes@teleperformance.com
+Andres Saldarriaga Ramirez		Andres.saldarriaga@teleperformance.com
+Camilo Quevedo Urrego		Camilo.quevedourrego@teleperformance.com
+Cristian Apolinar Joven		Cristian.apolinarjoven@teleperformance.com
+Juan Diego Calderón Garzón		Juan.calderongarzon@teleperformance.com
+Ramkrishan Tripathi		Ramkrishan.tripathi@teleperformance.com
+Blas Alarcon Rueda	Quality Assurance Analyst	Blas.alarconrueda@teleperformance.com
+
+
+![image.png](/.attachments/image-1131f694-0450-4f27-8189-520d350ed2b8.png)
+
+
