@@ -152,3 +152,14 @@ Blas Alarcon Rueda	Quality Assurance Analyst	Blas.alarconrueda@teleperformance.c
 ![image.png](/.attachments/image-1131f694-0450-4f27-8189-520d350ed2b8.png)
 
 
+**Guide Creation New Client:**
+https://teleperformance.sharepoint.com/:b:/s/ApplicationSupportTeam/ERpzE8fl2gVGqC0PkPd88c4BmnJ6_1ZYwYfg1Ul6yiO8Rw?email=Johonny.AhumadaPereira%40teleperformance.com&e=J0y0B9
+
+
+word format
+
+https://teleperformance.sharepoint.com/:w:/s/ApplicationSupportTeam/ERsjPrDUy2NLu1S_IIItx7IB3RBWgU-q0roR_wsMD23jbA?email=Johonny.AhumadaPereira%40teleperformance.com&e=PW9ZnX
+
+**The firs you  need search the client in client table** 
+![imagen.png](/.attachments/imagen-a5046ea2-aebc-4eda-9388-efa8cd74f446.png)
+
