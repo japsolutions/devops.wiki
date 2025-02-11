@@ -230,3 +230,139 @@ inner join locations.Country LC ON L.CountryTpCode = LC.CountryTpCode
 
 ![image.png](/.attachments/image-a9bdba8e-f239-4dea-bfbc-74c18f9bff61.png)
 
+-----
+Tecnical componet
+- [ ] ****Architecture Notify****
+------------------------------------------------------------------------------------------------------------------------
+
+![image.png](/.attachments/image-e0bddc7d-1d6e-4fd5-8d28-62d204a8d51c.png)
+
+- [ ] Database:** 
+- **Principal **database****(Application)
+- **azprd-neu-tpnt-sqldb01 :  This is the principal database for notify**. contain all the tables that are worked in the application. this database has a data centralization structure.
+
+# Tables
+
+ **Config.Menu** - **Lobs.Chanel** - **Logs.lob** - **Locations.Country** - **Location.Location** - **Location.Region** - **Logs.logType**  - **parameters. Parameters**- **parameters.ParametersTypes**  - **User** -   ***user.UserAuthentication**** - **user.UserClientLoction** - **user.Userlob** - **user.Userlog** - ****user.UserRole***
+
+![image.png](/.attachments/image-dc1610cb-56d0-498f-84b2-ec9a101231fb.png)
+
+- **Customer database**     **(Client)**
+- [ ] **Table Client**
+This table has all the clients in the principal database each client has a unique code the field is called  "Clientpcode" for data centralization purposes.
+
+![image.png](/.attachments/image-7ecdc5bc-d9cd-46b5-b69a-bbedabe4c443.png)
+
+- [ ] **Table Clientlocation :**
+This table contains the location of the campaign and clientpcode Field.
+
+![image.png](/.attachments/image-34e52f1d-6ec9-47f6-baac-c3a746ff5a77.png)
+
+- [ ] **Table parameters :**
+This table is for specific functionality into the application to able some features in notify :
+
+![image.png](/.attachments/image-9ed34f95-56dc-4774-81a8-9e0400c13cfd.png)
+
+- [ ] **Table Clientparameters :**
+
+![image.png](/.attachments/image-d34482e8-a770-4d61-844b-41030317d3a9.png)
+
+
+- [ ] **Table products:**
+This table is for API´S integration with other applications
+
+![image.png](/.attachments/image-5658a80d-0e25-4661-8aa3-853a33a8d606.png)
+
+
+- [ ] **Table userAutenticathionMethod:**
+This table is for API´s integration with other applications 
+
+![image.png](/.attachments/image-e9093474-1fb7-43ad-9c35-7ee140e31c33.png)
+
+- [ ] **Table userAutenticathion:**
+This table is for API´s integration with other applications when each user has a code
+
+![image.png](/.attachments/image-7513080c-c414-4d3c-9f6a-63ee57295e90.png)
+
+SELECT TOP (1000) [UserId]
+      ,[UserFirstName]
+      ,[UserLastName]
+      ,[UserName]
+      ,[UserEmailAddress]
+      ,[UserCCMS]
+      ,[UserCCMSId]
+      ,[LocationId]
+  FROM [users].[User] where [UserCCMS] ='yudi.8'
+
+
+# Scripts Create
+
+- [ ] **ADJUST ADD CLIENT LOCATION**
+ 
+SELECT  UC.UserEmailAddress, CL.ClientLocationId, C.ClientName, C.ClientTpCode
+  FROM [users].[UserClientLocation] UC 
+  inner join [clients].ClientLocation CL ON UC.ClientLocationId = CL.ClientLocationId
+  inner join [clients].Client C ON CL.ClientTpCode = C.ClientTpCode
+  --where [UserEmailAddress] = 'ahumadapereira.5@nlsa.teleperformance.com'
+
+SELECT C.ClientTpCode, C.ClientName, CL.ClientLocationId,CL.AuditClientLocationId, CL.LocationId, LC.CountryName from  [clients].ClientLocation CL 
+  inner join [clients].Client C ON CL.ClientTpCode = C.ClientTpCode
+  inner join locations.Location L ON CL.LocationId = L.LocationId
+  inner join locations.Country LC ON L.CountryTpCode = LC.CountryTpCode
+
+   
+  INSERT INTO [users].[UserClientLocation]
+           ([UserEmailAddress]
+           ,[ClientLocationId])
+     VALUES
+           (<UserEmailAddress, varchar(70),>
+           ,<ClientLocationId, int,>)
+
+-----
+- [ ] To create a New User 
+- [ ]  Table name: User.userlocationId
+
+SELECT TOP (1000) [UserClientLocationId]
+      ,[UserEmailAddress]
+      ,[ClientLocationId]
+  FROM [users].[UserClientLocation] where UserEmailAddress = 'ahumadapereira.5@nlsa.teleperformance.com'
+
+  insert into users.UserClientLocation
+  values ('ahumadapereira.5@nlsa.teleperformance.com', 6);
+
+
+
+- [ ]  **ADD NEW ROL****
+ 
+**--Select * from [users].[Role] --- RoleTpCode**
+
+ declare @user varchar(50);
+set @user = 'ahumadapereira5@nlsa.teleperformance.com'
+ 
+select * from [users].[UserRole] where UserEmailAddress = @user
+
+----
+
+- [ ] **ADD NEW USER ROL**
+
+   --select * from [users].[Role] --- RoleTpCode
+ 
+declare @user varchar(50);
+set @user = 'ahumadapereira.5@nlsa.teleperformance.com'
+ 
+select * from [users].[UserRole] where UserEmailAddress = @user
+
+
+
+
+----
+
+# User Role
+
+
+  **INSERT INTO [users].[UserRole] ([UserEmailAddress], [RoleTpCode]) VALUES ('XXXXXX.8@nlsa.teleperformance.com',380003)**
+
+
+![image.png](/.attachments/image-7229d6d4-a84f-4806-96aa-793ca6b0d6c0.png)
+
+
