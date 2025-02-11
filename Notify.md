@@ -365,4 +365,96 @@ select * from [users].[UserRole] where UserEmailAddress = @user
 
 ![image.png](/.attachments/image-7229d6d4-a84f-4806-96aa-793ca6b0d6c0.png)
 
+----
+
+
+
+# **Notify**
+
+**It is a product that sends notifications quickly to all agents at the same time for this reason this application was created**
+
+- [ ] **Interface**
+
+![image.png](/.attachments/image-d6550324-286e-42d6-9094-2ac6f0d5887b.png)
+
+- [ ] **Configuration Module**
+
+![image.png](/.attachments/image-03da7001-4efa-4939-8230-ec6d4a6a733d.png)
+
+
+# **1. Create a campaign**
+
+**1.1 We need to create some Groups (for example ventas, etc.) **
+
+![image.png](/.attachments/image-0b033e69-4ca9-4def-86a7-c0c0aa49370f.png)
+
+**1.2 Upload the Excel file to create the User** or download the template
+
+**Excel file Template**
+https://teleperformance-my.sharepoint.com/:x:/r/personal/ahumadapereira_5_nlsa_teleperformance_com/Documents/Tool/CampaignCreationTemplate.csv?d=wf06b1b2519b04ba3934e625262b86c61&csf=1&web=1&e=Lss9kp
+
+![image.png](/.attachments/image-ee1bb0ff-0669-461c-8289-f538e402863a.png)
+
+- [ ] **Upload  file process** 
+![image.png](/.attachments/image-2d6d4ba1-7b70-471b-a3c2-729f557d45f4.png)
+![image.png](/.attachments/image-91dd4a98-9a20-4a60-91ea-bfbd4f4999b4.png)
+
+**User Role in Notify**
+![image.png](/.attachments/image-be0e4c44-469f-447b-94bd-a6c5a4ffd246.png)
+
+- [ ] **You can create a new user manually in the same group**
+![image.png](/.attachments/image-19c79beb-a048-45b0-97a8-2ee709527cc7.png)
+
+- [ ]  **After creating a campaign you can create a notification****
+
+![image.png](/.attachments/image-56f0118d-e4ce-4776-92c6-02318ce6cc24.png)
+
+![image.png](/.attachments/image-772b11ef-67d3-48be-b4ee-5b14d84af47b.png)
+
+- [ ] **To create the notifications, The notification is created and the campaign to which it will be sent en masse is indicated. ** you can send the notification for the campaign or user****
+
+![image.png](/.attachments/image-ea0ed7c4-659b-4de2-a0b2-bff887993c09.png)
+
+- [ ] **You can send two options to send notifications**
+
+- **Text**
+- **Image**
+
+![image.png](/.attachments/image-84dcea75-fbae-4937-bd71-6443d8bb0b14.png)
+
+![image.png](/.attachments/image-8bbcf731-dea4-4062-9ca6-ab23a30581b9.png)
+
+![image.png](/.attachments/image-3087a54b-ded4-4a2c-bc93-989baaeaebad.png)
+
+
+**Example Notifications**
+
+![image.png](/.attachments/image-2aa63910-983b-4f62-bf77-15d0fcca2ebd.png)
+
+- [ ] **You can resent the notifications as admin** 
+
+![image.png](/.attachments/image-2de3eef9-1e91-430d-82dc-9e582cfa6676.png)
+
+![image.png](/.attachments/image-49b67c6a-ee64-40ca-983f-172fd7dd4490.png)
+
+- [ ] **You can send an image**
+![image.png](/.attachments/image-f89405f9-cd43-4ed0-ad18-073ba0f3422f.png)
+
+- [ ] **You can schedule a notification on a specific day or date**
+
+![image.png](/.attachments/image-a9685f4c-0b1d-40ca-bd6e-df7af0d2c43e.png)
+![image.png](/.attachments/image-2a096dd8-9846-46a7-b1be-afcdeb3996ec.png)
+![image.png](/.attachments/image-4d9822c3-3783-427b-babd-3510b2993e60.png)
+
+- [ ] **You can review the flow of activities**
+
+![image.png](/.attachments/image-8055c985-d358-4af8-9fba-d044e278205c.png)
+
+- [ ] **You Can see in the report Options all the Notifications in the dashboard in POWER BI tool**
+
+![image.png](/.attachments/image-403e23ce-0b3f-4833-8038-ea62e0d0db69.png)
+![image.png](/.attachments/image-a473bfef-78b9-42f2-9bb7-1f0dd9c00348.png)
+![image.png](/.attachments/image-b8dc1365-f364-4ea9-926b-26c82564be0f.png)
+
+
 
