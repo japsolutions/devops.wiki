@@ -127,35 +127,9 @@ Url app service 3: api.notify.ontp.app/msg
 Url app service 4: api.notify.ontp.app/business
 
 
-![image.png](/.attachments/image-6f47c0c7-3dc0-4bc6-89f9-689d60b7664f.png)
-
-![image.png](/.attachments/image-4382c59f-657e-4513-a1c8-4dbf47fcccfc.png)
----
-![image.png](/.attachments/image-b8edfafc-097c-4d4b-8856-f8a02b52ae89.png)
----
-![image.png](/.attachments/image-c641016a-78e8-4738-a4b5-819e3d1465eb.png)
----
-![image.png](/.attachments/image-d52a23da-a844-4a1a-a8e4-62d425fc681b.png)
----
-![image.png](/.attachments/image-d84d6fe4-41d0-45f9-9663-e62826077653.png)
----
-![image.png](/.attachments/image-7d0f9552-7a7f-4d88-b645-46bbf43d132b.png)
-
----
-![image.png](/.attachments/image-b573656c-cc43-48df-abfc-a0aa6185fb93.png)
----
-![image.png](/.attachments/image-5e669c3b-14e0-4667-af27-4b2481244a5a.png)
----
-![image.png](/.attachments/image-f44ee7cd-3f7e-4036-abce-4377e88f33e3.png)
----
-![image.png](/.attachments/image-5d8dd820-cb9a-4157-b1b1-ea68274cba8a.png)
----
-![image.png](/.attachments/image-c93e7b07-d6ad-47a3-a09e-12a692819134.png)
----
-![image.png](/.attachments/image-3417b36b-149b-4dcb-9e4e-72712854ccfc.png)
 
 *Super Admin Guide
-![image.png](/.attachments/image-df49fa73-57d4-49a0-ab15-761ddd79ca6b.png)
+
 
 ---
 
