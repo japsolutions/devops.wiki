@@ -1,4 +1,6 @@
- [ ] **Modules WD**
+https://app.vsaex.visualstudio.com/me?mkt=es-CO 
+
+[ ] **Modules WD**
 - **HCM**
 [Workday KPMG-Teleperformance - HCM - Todos los documentos](https://teleperformance.sharepoint.com/sites/WorkdayKPMG-Teleperformance/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=0i1MUM&FolderCTID=0x01200043AADE6429A62C438F857EC7365D0DE6&ovuser=638fcbaf%2Dba4c%2D43e1%2Dadae%2D5475c970fe10%2Cahumadapereira%2E5%40nlsa%2Eteleperformance%2Ecom&OR=Teams%2DHL&CT=1739200518731&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiIxNDE1LzI1MDEwNjIwNDEyIiwiSGFzRmVkZXJhdGVkVXNlciI6dHJ1ZX0%3D&id=%2Fsites%2FWorkdayKPMG%2DTeleperformance%2FShared%20Documents%2FGeneral%2F2%2E%20Phase%201%2D%20Pilots%2F09%2E%20BAU%2F01%2E%20Knowledge%20transfer%2FKT%20Recordings%2FFunctional%2FHCM&viewid=6582c288%2D169c%2D40e6%2D874e%2D1ca195b25b29)
 - **Recruiting**
