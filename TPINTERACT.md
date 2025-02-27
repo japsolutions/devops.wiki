@@ -59,3 +59,10 @@ https://portal.azure.com/#@teleperformance.onmicrosoft.com/resource/subscription
 
 Resources group for UAT POC : azpcinp-neu-interact-rg
 https://portal.azure.com/#@teleperformance.onmicrosoft.com/resource/subscriptions/ff0cd838-0f3d-499a-b912-a564bd0dfaff/resourceGroups/azpcinp-neu-interact-rg/overview
+
+TP Interact GenAI US Production US VM: pcieusigaiwvm01
+https://portal.azure.com/#@teleperformance.onmicrosoft.com/resource/subscriptions/ada45fc3-420e-4af0-a5d3-38cd1999c3a2/resourceGroups/azpci-eus-igai-rg01/providers/Microsoft.Compute/virtualMachines/pcieusigaiwvm01/overview 
+
+TP Interact Production VM: pcineutpinwvm01
+https://portal.azure.com/#@teleperformance.onmicrosoft.com/asset/Microsoft_Azure_Compute/VirtualMachine/subscriptions/ada45fc3-420e-4af0-a5d3-38cd1999c3a2/resourceGroups/AZPCI-NEU-TPIN-RG01/providers/Microsoft.Compute/virtualMachines/pcineutpinwvm01 
+
